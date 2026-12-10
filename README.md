@@ -7,6 +7,7 @@
 |🅿️|Pashov Audit Group|
 
 # 2026
+- Vault (undisclosed) 🅿️
 - Payments (undisclosed) 🅿️
 - Perpetuals market (undisclosed) 🅿️
 - Stablecoin (undisclosed) 🅿️
