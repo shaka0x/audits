@@ -7,6 +7,7 @@
 |🅿️|Pashov Audit Group|
 
 # 2026
+- Governance (undisclosed) 🅿️
 - Vault (undisclosed) 🅿️
 - Payments (undisclosed) 🅿️
 - Perpetuals market (undisclosed) 🅿️
